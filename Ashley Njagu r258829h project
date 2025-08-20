@@ -1,0 +1,17 @@
+AGE_LIMIT=25
+HEIGHT_LIMIT=100
+name=input("Enter you name: ")
+Age=int(input("Enter your age:"))
+height =float(input("how tall are you?:"))
+print("Hello",name)
+print("your age is",Age)
+print ("your height is"+str(height)+"cm")
+
+if Age>=AGE_LIMIT:
+    print("You are old enough to proceed.")
+else:
+    print("You are too young to proceed.")
+
+if height>=100:
+    print("you are tall enough to proceed.")
+else:print("you are too short to proceed.")
